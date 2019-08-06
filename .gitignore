@@ -23,3 +23,5 @@
 /Guardfile
 bolt-debug.log
 .rerun.json
+
+AUTO_HISTORY.txt
